@@ -1,0 +1,20 @@
+[
+	{
+		"firstName": "karun",
+		"lastName": "Yadav",
+		"dob": "1997-12-31",
+		"street": "XYZ Street",
+		"postalCode": "201001",
+		"city": "Ghaziabad",
+		"state": "Uttar Pardesh",
+		"country": "AL",
+		"phone": "8376033150",
+		"emailAddress": "karunyadav@gmail.com",
+		"password": "Lskrk!0123",
+		"categories": "Hand Tools",
+		"addToCart": ["Combination Pliers", "Thor Hammer"],
+		"deliveryMode": "Cash on Delivery",
+		"paymentSuccessful": "Payment was successful",
+		"orderSuccessful": "Thanks for your order! Your invoice number is"
+	}
+]
